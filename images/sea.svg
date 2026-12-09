@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Морской закат">
+  <defs>
+    <linearGradient id="sea-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2a63"/>
+      <stop offset="0.5" stop-color="#a4588a"/>
+      <stop offset="0.78" stop-color="#f08b62"/>
+      <stop offset="1" stop-color="#ffd39a"/>
+    </linearGradient>
+    <linearGradient id="sea-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b5d94"/>
+      <stop offset="1" stop-color="#141d3c"/>
+    </linearGradient>
+    <radialGradient id="sea-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3cf"/>
+      <stop offset="0.55" stop-color="#ffcf7d"/>
+      <stop offset="1" stop-color="#ffb257" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sea-sky)"/>
+  <circle cx="560" cy="330" r="150" fill="url(#sea-sun)"/>
+  <circle cx="560" cy="330" r="52" fill="#ffe6a8"/>
+  <g fill="#ffffff" opacity="0.25">
+    <ellipse cx="200" cy="130" rx="90" ry="20"/>
+    <ellipse cx="270" cy="118" rx="55" ry="14"/>
+    <ellipse cx="650" cy="170" rx="80" ry="17"/>
+  </g>
+  <path d="M0 360 Q200 340 400 360 T800 360 L800 600 L0 600 Z" fill="url(#sea-water)"/>
+  <g stroke="#ffd59a" stroke-width="5" fill="none" opacity="0.5">
+    <path d="M470 380 q90 -8 180 0"/>
+    <path d="M500 410 q70 -7 140 0"/>
+    <path d="M530 440 q50 -6 100 0"/>
+  </g>
+  <g stroke="#9fb5e8" stroke-width="4" fill="none" opacity="0.45">
+    <path d="M60 420 q60 -14 120 0 t120 0"/>
+    <path d="M140 500 q70 -16 140 0 t140 0"/>
+    <path d="M420 540 q60 -14 120 0 t120 0"/>
+    <path d="M40 570 q70 -16 140 0 t140 0"/>
+  </g>
+  <path d="M600 470 l34 10 -34 10 -10 30 -10 -30 -34 -10 34 -10 10 -30 Z" fill="#ffe8b8" opacity="0.75"/>
+</svg>

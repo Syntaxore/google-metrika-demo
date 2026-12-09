@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Маршрут — авторские путешествия по России: Алтай, Байкал, Карелия и не только.">
+    <title>Маршрут — авторские путешествия</title>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="logo" href="#top" aria-label="Маршрут — на главную">
+                <span class="logo-mark" aria-hidden="true">М</span>
+                <span class="logo-text">Маршрут<span class="logo-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+                <a href="#directions" class="nav-link">Направления</a>
+                <a href="#about" class="nav-link">О нас</a>
+                <a href="#reviews" class="nav-link">Отзывы</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+                <a href="#contacts" class="btn btn-sm btn-primary nav-cta">Подобрать тур</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero" aria-labelledby="heroTitle">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <p class="eyebrow">Авторские путешествия по России</p>
+                <h1 id="heroTitle">Места, в которые хочется вернуться</h1>
+                <p class="hero-text">Небольшие группы, продуманные маршруты и гиды, которые знают каждый перевал. Соберём путешествие под ваш ритм.</p>
+                <div class="hero-actions">
+                    <a href="#directions" class="btn btn-primary" id="exploreBtn">Смотреть направления</a>
+                    <a href="#contacts" class="btn btn-ghost">Обсудить маршрут</a>
+                </div>
+                <dl class="hero-stats">
+                    <div>
+                        <dt>12</dt>
+                        <dd>направлений</dd>
+                    </div>
+                    <div>
+                        <dt>4 800+</dt>
+                        <dd>путешественников</dd>
+                    </div>
+                    <div>
+                        <dt>9 лет</dt>
+                        <dd>в экспедициях</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section" id="directions" aria-labelledby="directionsTitle">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Куда поехать</p>
+                    <h2 id="directionsTitle">Направления сезона</h2>
+                    <p class="section-lead">Четыре маршрута, которые особенно хороши этим летом. Нажмите «Подробнее», чтобы увидеть программу.</p>
+                </div>
+
+                <div class="cards" id="cardsGrid">
+                    <article class="card reveal">
+                        <img class="card-img" src="./images/alps.svg" alt="Горный пейзаж с озером на Алтае" loading="lazy">
+                        <div class="card-body">
+                            <span class="tag">Горы</span>
+                            <h3>Алтай</h3>
+                            <p>Кедровые леса, бирюзовые озёра и перевалы, где хочется задержаться навсегда.</p>
+                            <div class="card-footer">
+                                <span class="price">от 54 900 ₽</span>
+                                <button class="btn btn-sm btn-outline details-btn" type="button"
+                                    data-title="Алтай"
+                                    data-price="от 54 900 ₽"
+                                    data-img="./images/alps.svg"
+                                    data-text="Семь дней среди гор и озёр: треккинг к смотровым площадкам, сплав по Катуни и ночёвки в палаточном лагере. Подходит новичкам — маршрут умеренной сложности.">
+                                    Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card reveal">
+                        <img class="card-img" src="./images/sea.svg" alt="Закат над водой на Байкале" loading="lazy">
+                        <div class="card-body">
+                            <span class="tag">Озеро</span>
+                            <h3>Байкал</h3>
+                            <p>Прозрачный лёд, тишина бухт и закаты, ради которых стоит ехать через полстраны.</p>
+                            <div class="card-footer">
+                                <span class="price">от 62 400 ₽</span>
+                                <button class="btn btn-sm btn-outline details-btn" type="button"
+                                    data-title="Байкал"
+                                    data-price="от 62 400 ₽"
+                                    data-img="./images/sea.svg"
+                                    data-text="Пять дней на берегу самого глубокого озера планеты: прогулки по льду, баня у воды и поездка на остров Ольхон. В стоимость входит проживание и питание.">
+                                    Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card reveal">
+                        <img class="card-img" src="./images/forest.svg" alt="Северный лес и озеро в Карелии" loading="lazy">
+                        <div class="card-body">
+                            <span class="tag">Лес</span>
+                            <h3>Карелия</h3>
+                            <p>Сосны, шхеры и белые ночи. Медленный отдых на воде и в лесу без спешки.</p>
+                            <div class="card-footer">
+                                <span class="price">от 38 700 ₽</span>
+                                <button class="btn btn-sm btn-outline details-btn" type="button"
+                                    data-title="Карелия"
+                                    data-price="от 38 700 ₽"
+                                    data-img="./images/forest.svg"
+                                    data-text="Четыре дня на байдарках среди шхер: ночёвки на островах, уха на костре и утренний туман над водой. Снаряжение и инструктор включены.">
+                                    Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card reveal">
+                        <img class="card-img" src="./images/city.svg" alt="Ночной городской пейзаж Санкт-Петербурга" loading="lazy">
+                        <div class="card-body">
+                            <span class="tag">Город</span>
+                            <h3>Петербург</h3>
+                            <p>Разводные мосты, дворы-колодцы и лучшие кофейни — город, который не отпускает.</p>
+                            <div class="card-footer">
+                                <span class="price">от 29 900 ₽</span>
+                                <button class="btn btn-sm btn-outline details-btn" type="button"
+                                    data-title="Петербург"
+                                    data-price="от 29 900 ₽"
+                                    data-img="./images/city.svg"
+                                    data-text="Три дня в городе на Неве: авторская прогулка по крышам, ночная экскурсия по каналам и завтрак с видом на Исаакиевский собор.">
+                                    Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card reveal is-extra" hidden>
+                        <img class="card-img" src="./images/desert.svg" alt="Дюны и пустынный пейзаж Дагестана" loading="lazy">
+                        <div class="card-body">
+                            <span class="tag">Пустыня</span>
+                            <h3>Дагестан</h3>
+                            <p>Барханы, горные аулы и каспийский ветер. Контрастный маршрут для смелых.</p>
+                            <div class="card-footer">
+                                <span class="price">от 44 500 ₽</span>
+                                <button class="btn btn-sm btn-outline details-btn" type="button"
+                                    data-title="Дагестан"
+                                    data-price="от 44 500 ₽"
+                                    data-img="./images/desert.svg"
+                                    data-text="Шесть дней от Махачкалы до Дербента: крепость Нарын-Кала, Сулакский каньон и ночь в горах у местных жителей.">
+                                    Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card reveal is-extra" hidden>
+                        <img class="card-img" src="./images/alps.svg" alt="Вулканический пейзаж Камчатки" loading="lazy">
+                        <div class="card-body">
+                            <span class="tag">Вулканы</span>
+                            <h3>Камчатка</h3>
+                            <p>Вулканы, океан и горячие источники. Путешествие для тех, кто любит масштаб.</p>
+                            <div class="card-footer">
+                                <span class="price">от 78 000 ₽</span>
+                                <button class="btn btn-sm btn-outline details-btn" type="button"
+                                    data-title="Камчатка"
+                                    data-price="от 78 000 ₽"
+                                    data-img="./images/alps.svg"
+                                    data-text="Восемь дней среди вулканов: подъём к кратеру, купание в термальных источниках и прогулка по чёрному песку Тихого океана.">
+                                    Подробнее
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="section-actions">
+                    <button class="btn btn-outline" id="showMore" type="button">Показать ещё</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="about" aria-labelledby="aboutTitle">
+            <div class="container about-grid">
+                <div class="about-text reveal">
+                    <p class="eyebrow">О проекте</p>
+                    <h2 id="aboutTitle">Путешествия без суеты</h2>
+                    <p>Мы собираем небольшие группы до 10 человек и строим маршруты так, чтобы оставалось место для спонтанности. Никаких автобусов на 50 мест и галопа по достопримечательностям.</p>
+                    <p>Каждый гид — местный житель или опытный инструктор. Мы отвечаем за безопасность, продумываем логистику и берём на себя организацию, чтобы вы просто смотрели по сторонам.</p>
+                    <ul class="check-list">
+                        <li>Группы до 10 человек</li>
+                        <li>Проверенные гиды и инструкторы</li>
+                        <li>Питание и проживание включены</li>
+                        <li>Помощь 24/7 в поездке</li>
+                    </ul>
+                </div>
+                <div class="about-media reveal">
+                    <img src="./images/hero.svg" alt="Горный пейзаж на закате" loading="lazy">
+                    <div class="about-badge">
+                        <strong>9 лет</strong>
+                        <span>организуем экспедиции</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="reviews" aria-labelledby="reviewsTitle">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Отзывы</p>
+                    <h2 id="reviewsTitle">Что говорят путешественники</h2>
+                </div>
+                <div class="reviews">
+                    <figure class="review reveal">
+                        <blockquote>«Алтай превзошёл ожидания. Всё продумано до мелочей, а гид знал ответы на любые вопросы».</blockquote>
+                        <figcaption>Мария, Москва</figcaption>
+                    </figure>
+                    <figure class="review reveal">
+                        <blockquote>«Первый раз в Карелии — и сразу влюбилась. Байдарки, туман и очень тёплая команда».</blockquote>
+                        <figcaption>Илья, Санкт-Петербург</figcaption>
+                    </figure>
+                    <figure class="review reveal">
+                        <blockquote>«Байкал зимой — это космос. Организация на высшем уровне, ни одной лишней минуты».</blockquote>
+                        <figcaption>Анна, Казань</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="contacts" aria-labelledby="contactsTitle">
+            <div class="container contacts-grid">
+                <div class="contacts-info reveal">
+                    <p class="eyebrow">Контакты</p>
+                    <h2 id="contactsTitle">Подберём маршрут под вас</h2>
+                    <p>Оставьте почту — пришлём гид по направлениям и поможем выбрать даты. Это демо-форма учебного проекта.</p>
+                    <ul class="contact-list">
+                        <li><span>Почта</span><a href="mailto:hello@marshrut.example">hello@marshrut.example</a></li>
+                        <li><span>Телефон</span><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+                        <li><span>Город</span>Москва, ул. Примерная, 1</li>
+                    </ul>
+                </div>
+                <form class="subscribe-form reveal" id="subscribeForm" novalidate>
+                    <label for="email">Ваша почта</label>
+                    <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+                    <label for="destination">Интересующее направление</label>
+                    <select id="destination" name="destination">
+                        <option>Алтай</option>
+                        <option>Байкал</option>
+                        <option>Карелия</option>
+                        <option>Петербург</option>
+                        <option>Пока не знаю</option>
+                    </select>
+                    <button class="btn btn-primary" type="submit">Получить гид</button>
+                    <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo logo-light" href="#top">
+                <span class="logo-mark" aria-hidden="true">М</span>
+                <span class="logo-text">Маршрут<span class="logo-dot">.</span></span>
+            </a>
+            <p class="footer-note">Демо-сайт для учебного проекта. Изображения — векторные иллюстрации.</p>
+            <p class="footer-year">© <span id="year"></span> Маршрут</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="modal" aria-hidden="true">
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" type="button" data-close aria-label="Закрыть окно">×</button>
+            <img class="modal-img" id="modalImg" src="./images/alps.svg" alt="">
+            <div class="modal-body">
+                <h3 id="modalTitle">Направление</h3>
+                <p id="modalText"></p>
+                <div class="modal-footer">
+                    <span class="price" id="modalPrice"></span>
+                    <button class="btn btn-primary" id="bookBtn" type="button">Забронировать</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

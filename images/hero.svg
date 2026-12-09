@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2a6b"/>
+      <stop offset="0.45" stop-color="#5b4b9e"/>
+      <stop offset="0.7" stop-color="#e57a6b"/>
+      <stop offset="1" stop-color="#f9c784"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3e73"/>
+      <stop offset="1" stop-color="#1a2547"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#43598f"/>
+      <stop offset="1" stop-color="#273358"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a5fa0"/>
+      <stop offset="1" stop-color="#12223f"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff6d5"/>
+      <stop offset="0.5" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#ffb347" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1180" cy="470" r="240" fill="url(#sun)"/>
+  <circle cx="1180" cy="470" r="86" fill="#ffe8a8"/>
+  <g opacity="0.35" fill="#ffffff">
+    <ellipse cx="420" cy="180" rx="140" ry="34"/>
+    <ellipse cx="520" cy="160" rx="90" ry="26"/>
+    <ellipse cx="1300" cy="150" rx="120" ry="28"/>
+  </g>
+  <path d="M0 640 L260 400 L520 640 Z" fill="url(#m2)"/>
+  <path d="M260 400 L340 470 L300 470 L380 540 L440 500 L520 640 Z" fill="#dfe6f5" opacity="0.9"/>
+  <path d="M420 660 L760 330 L1120 660 Z" fill="url(#m1)"/>
+  <path d="M760 330 L850 420 L800 420 L880 510 L820 490 L900 570 L960 540 L1120 660 Z" fill="#eef2fb" opacity="0.92"/>
+  <path d="M980 660 L1240 430 L1520 660 Z" fill="url(#m2)"/>
+  <path d="M1240 430 L1310 500 L1270 500 L1340 560 L1380 540 L1520 660 Z" fill="#e6ecf9" opacity="0.85"/>
+  <rect y="655" width="1600" height="245" fill="url(#sea)"/>
+  <g opacity="0.5" stroke="#9fc2ff" stroke-width="3" fill="none">
+    <path d="M100 720 q60 -16 120 0 t120 0"/>
+    <path d="M720 760 q70 -18 140 0 t140 0"/>
+    <path d="M1120 810 q60 -16 120 0 t120 0"/>
+    <path d="M300 840 q70 -18 140 0 t140 0"/>
+  </g>
+  <circle cx="1180" cy="720" r="70" fill="#ffd98a" opacity="0.35"/>
+</svg>

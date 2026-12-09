@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Пустыня и дюны">
+  <defs>
+    <linearGradient id="desert-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7b267"/>
+      <stop offset="0.55" stop-color="#f79d65"/>
+      <stop offset="1" stop-color="#f4845f"/>
+    </linearGradient>
+    <linearGradient id="desert-dune1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d29a"/>
+      <stop offset="1" stop-color="#e0a860"/>
+    </linearGradient>
+    <linearGradient id="desert-dune2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8b271"/>
+      <stop offset="1" stop-color="#c98a48"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#desert-sky)"/>
+  <circle cx="560" cy="220" r="76" fill="#fff1c2"/>
+  <circle cx="560" cy="220" r="110" fill="#fff1c2" opacity="0.22"/>
+  <path d="M0 380 Q180 300 380 370 T800 340 L800 600 L0 600 Z" fill="url(#desert-dune1)"/>
+  <path d="M0 470 Q220 380 430 460 T800 430 L800 600 L0 600 Z" fill="url(#desert-dune2)"/>
+  <path d="M0 540 Q200 490 420 540 T800 520 L800 600 L0 600 Z" fill="#b9793c"/>
+  <g fill="#7a4a24" opacity="0.6">
+    <path d="M170 470 l12 -40 12 40 Z"/>
+    <path d="M194 470 l10 -30 10 30 Z"/>
+  </g>
+  <g stroke="#ffe0ac" stroke-width="3" fill="none" opacity="0.55">
+    <path d="M80 430 q80 -18 160 0"/>
+    <path d="M520 480 q70 -16 140 0"/>
+  </g>
+</svg>
